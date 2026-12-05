@@ -22,7 +22,7 @@ The volcano plot shows log2 fold change against minus log10 adjusted p-value. Ge
 
 ## Plots
 
-![Heatmap, PCA, volcano plot, and earlier heatmap screenshots](screenshots.png)
+![Heatmap, PCA, and volcano plot screenshots](screenshots.png)
 
 ## analysis
 
