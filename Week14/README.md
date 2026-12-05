@@ -22,11 +22,11 @@ The volcano plot shows log2 fold change against minus log10 adjusted p-value. Ge
 
 ## Plots
 
-![Heatmap with color legend](<Screenshot 2026-12-04 at 7.01.19 PM.png>)
+![Heatmap with color legend](<screenshots/Screenshot 2026-12-04 at 7.01.19 PM.png>)
 
-![PCA plot](<Screenshot 2026-12-04 at 6.43.08 PM.png>)
+![PCA plot](<screenshots/Screenshot 2026-12-04 at 6.43.08 PM.png>)
 
-![Volcano plot](<Screenshot 2026-12-04 at 6.50.32 PM.png>)
+![Volcano plot](<screenshots/Screenshot 2026-12-04 at 6.50.32 PM.png>)
 
 ## analysis
 
